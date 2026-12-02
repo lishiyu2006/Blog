@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "game/游戏设计.md",
+                "file": "paper/如何写第一篇论文.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "游戏设计"
+              "title": "如何写第一篇论文"
             }
           }
         ],
@@ -176,7 +176,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "fast-note-sync:FNS菜单": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
@@ -189,8 +188,10 @@
   },
   "active": "e03dc3430e6c0cc6",
   "lastOpenFiles": [
-    "tool/Node.js/进程管理包.md",
     "game/游戏设计.md",
+    "paper/如何写第一篇论文.md",
+    "paper",
+    "tool/Node.js/进程管理包.md",
     "agent/网关/adr/0007-node-toolchain-nvm-pnpm-pm2.md",
     "agent/网关/adr/0006-sqlite-dual-db-prototype.md",
     "agent/网关/adr/0003-openclaw-as-agent-core.md",
@@ -220,11 +221,9 @@
     "frontend/vue/vue初级/4.Vue项目.md",
     "frontend/vue/vue初级/3.其他函数用法.md",
     "frontend/vue/vue初级/2.第一个Vue应用.md",
-    "frontend/vue/vue初级/1.Vue初始化.md",
     "frontend/Three.js",
     "frontend/ui",
     "frontend/原生",
-    "frontend/底层",
     "logo.png",
     "loge.png",
     "loge.jpg",
