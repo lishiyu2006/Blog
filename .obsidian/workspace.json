@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "llm/LLM/4.架构/2.循环神经网络RNN.md",
+                "file": "llm/LLM/4.架构/3.卷积接神经网络CNN.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2.循环神经网络RNN"
+              "title": "3.卷积接神经网络CNN"
             }
           }
         ]
@@ -173,6 +173,7 @@
   },
   "active": "30322e741690025f",
   "lastOpenFiles": [
+    "llm/LLM/4.架构/2.循环神经网络RNN.md",
     "agent/网关/adr/0005-mqtt-for-edge-telemetry.md",
     "agent/网关/05-数据库设计.md",
     "agent/网关/11-参考文献与相关研究.md",
@@ -201,7 +202,6 @@
     "agent/网关/09-原型验证方案.md",
     "agent/网关/08-部署与运维.md",
     "agent/网关/07-STM32边缘终端设计.md",
-    "agent/网关/06-Web前端设计.md",
     "agent/网关",
     "tool/Node.js",
     "linux/第一个服务器",
