@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "llm/LLM/5.model应用/回归模型/Logistic回归.md",
+                "file": "llm/LLM/5.model应用/回归模型/二类问题评判指标：混淆矩阵.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Logistic回归"
+              "title": "二类问题评判指标：混淆矩阵"
             }
           }
         ]
@@ -171,14 +171,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "fc0b8b4051c66274",
+  "active": "30322e741690025f",
   "lastOpenFiles": [
-    "llm/LLM/5.model应用/回归模型/逻辑回归.md",
     "llm/LLM/5.model应用/回归模型/Logistic回归.md",
     "llm/LLM/4.架构/1.全连接神经网络FCNN.md",
+    "llm/LLM/4.架构/2.循环神经网络RNN.md",
+    "llm/LLM/5.model应用/回归模型/二类问题评判指标：混淆矩阵.md",
+    "llm/LLM/5.model应用/回归模型/逻辑回归.md",
     "llm/LLM/4.架构/3.卷积接神经网络CNN.md",
     "llm/LLM/5.model应用/回归模型",
-    "llm/LLM/4.架构/2.循环神经网络RNN.md",
     "agent/网关/adr/0005-mqtt-for-edge-telemetry.md",
     "agent/网关/05-数据库设计.md",
     "agent/网关/11-参考文献与相关研究.md",
@@ -201,7 +202,6 @@
     "agent/网关/adr/0007-node-toolchain-nvm-pnpm-pm2.md",
     "agent/网关/adr/0006-sqlite-dual-db-prototype.md",
     "agent/网关/adr/0003-openclaw-as-agent-core.md",
-    "agent/网关/adr/0004-security-plugin-layer-in-process.md",
     "agent/网关/adr",
     "agent/网关",
     "tool/Node.js",
