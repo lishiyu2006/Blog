@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "pnpm",
+                "query": "梯度",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -74,7 +74,8 @@
               "title": "书签"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -173,13 +174,18 @@
   },
   "active": "30322e741690025f",
   "lastOpenFiles": [
-    "llm/LLM/5.model应用/回归模型/Logistic回归.md",
     "llm/LLM/2.基础网络组件/激活函数.md",
-    "llm/LLM/5.model应用/回归模型/二类问题评判指标：混淆矩阵.md",
     "llm/LLM/4.架构/1.全连接神经网络FCNN.md",
     "llm/LLM/4.架构/2.循环神经网络RNN.md",
-    "llm/LLM/5.model应用/回归模型/逻辑回归.md",
+    "llm/LLM/5.model应用/Transformer.md",
+    "llm/LLM/5.model应用/SVM支持向量机.md",
+    "llm/LLM/5.model应用/AIGC（人工智能生成内容）/扩散家族/stable duffusion.md",
+    "llm/LLM/5.model应用/AIGC（人工智能生成内容）/扩散家族/扩散模型DDPM（deosising diffusion probabilistic models）.md",
+    "llm/LLM/5.model应用/回归模型/Logistic回归.md",
+    "llm/LLM/4.架构/隐式马尔可夫模型HMM（声学模型）.md",
     "llm/LLM/4.架构/3.卷积接神经网络CNN.md",
+    "llm/LLM/5.model应用/回归模型/二类问题评判指标：混淆矩阵.md",
+    "llm/LLM/5.model应用/回归模型/逻辑回归.md",
     "llm/LLM/5.model应用/回归模型",
     "agent/网关/adr/0005-mqtt-for-edge-telemetry.md",
     "agent/网关/05-数据库设计.md",
@@ -195,13 +201,8 @@
     "111.md",
     "前端.md",
     "about.md",
-    "index.md",
     "logo.png",
-    "README.md",
     "paper",
-    "tool/Node.js/进程管理包.md",
-    "agent/网关/adr/0007-node-toolchain-nvm-pnpm-pm2.md",
-    "agent/网关/adr/0006-sqlite-dual-db-prototype.md",
     "agent/网关/adr",
     "agent/网关",
     "tool/Node.js",
