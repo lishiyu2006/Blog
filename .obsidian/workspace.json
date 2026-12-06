@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "llm/LLM/4.架构/1.全连接神经网络FCNN.md",
+                "file": "llm/LLM/2.基础网络组件/算法/K-mean.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1.全连接神经网络FCNN"
+              "title": "K-mean"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "梯度",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -74,8 +74,7 @@
               "title": "书签"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -174,11 +173,17 @@
   },
   "active": "30322e741690025f",
   "lastOpenFiles": [
-    "llm/LLM/4.架构/3.卷积接神经网络CNN.md",
     "llm/LLM/4.架构/2.循环神经网络RNN.md",
     "llm/LLM/4.架构/1.全连接神经网络FCNN.md",
-    "llm/LLM/1.preface.md",
+    "llm/LLM/2.基础网络组件/算法/K-mean.md",
+    "llm/LLM/2.基础网络组件/算法/层次聚类.md",
     "llm/LLM/2.基础网络组件/激活函数.md",
+    "llm/LLM/6.外部组件/RAG评估算法.md",
+    "llm/LLM/2.基础网络组件/算法/未命名",
+    "llm/LLM/2.基础网络组件/算法",
+    "llm/LLM/6.外部组件/RAG.md",
+    "llm/LLM/1.preface.md",
+    "llm/LLM/4.架构/3.卷积接神经网络CNN.md",
     "llm/LLM/5.model应用/Transformer.md",
     "llm/LLM/5.model应用/SVM支持向量机.md",
     "llm/LLM/5.model应用/AIGC（人工智能生成内容）/扩散家族/stable duffusion.md",
@@ -197,10 +202,6 @@
     "agent/1.preface.md",
     "agent/MCP.md",
     "agent/网关/adr/0002-mcp-gateway-as-sole-egress.md",
-    "paper/如何写第一篇论文.md",
-    "game/游戏设计.md",
-    "111.md",
-    "前端.md",
     "logo.png",
     "paper",
     "agent/网关/adr",
@@ -209,8 +210,6 @@
     "linux/第一个服务器",
     "tool/包管理器",
     "frontend/vue/vue进阶/pinia",
-    "frontend/Three.js",
-    "frontend/ui",
     "loge.png",
     "loge.jpg",
     "4749bb847d50d0f0204e4c72ec09bdb7.png",
