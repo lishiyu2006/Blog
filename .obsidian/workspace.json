@@ -11,13 +11,32 @@
             "id": "343efa851db41675",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "llm/LLM/5.model应用/AIGC（人工智能生成内容）/扩散家族/扩散模型DDPM（deosising diffusion probabilistic models）.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "扩散模型DDPM（deosising diffusion probabilistic models）"
+            }
+          },
+          {
+            "id": "ad29e012bb0cfde6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "llm/LLM/5.model应用/AIGC（人工智能生成内容）/扩散家族/均方误差 (Mean Squared Error).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "均方误差 (Mean Squared Error)"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -49,7 +68,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "mse",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -167,12 +186,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "343efa851db41675",
+  "active": "ad29e012bb0cfde6",
   "lastOpenFiles": [
-    "llm/LLM/4.架构/2.循环神经网络RNN.md",
-    "llm/LLM/4.架构/4.门控循环单元GRU.md",
-    "llm/LLM/4.架构/3.卷积接神经网络CNN.md",
+    "llm/LLM/5.model应用/AIGC（人工智能生成内容）/扩散家族/扩散模型DDPM（deosising diffusion probabilistic models）.md",
+    "llm/LLM/5.model应用/AIGC（人工智能生成内容）/扩散家族/均方误差 (Mean Squared Error).md",
+    "llm/LLM/2.基础网络组件/损失",
     "llm/LLM/4.架构/隐式马尔可夫模型HMM（声学模型）.md",
+    "llm/LLM/4.架构/4.门控循环单元GRU.md",
+    "llm/LLM/4.架构/2.循环神经网络RNN.md",
+    "llm/LLM/4.架构/3.卷积接神经网络CNN.md",
     "llm/LLM/2.基础网络组件/算法/K-mean.md",
     "llm/LLM/2.基础网络组件/算法/层次聚类.md",
     "llm/LLM/4.架构/1.全连接神经网络FCNN.md",
@@ -185,7 +207,6 @@
     "llm/LLM/5.model应用/Transformer.md",
     "llm/LLM/5.model应用/SVM支持向量机.md",
     "llm/LLM/5.model应用/AIGC（人工智能生成内容）/扩散家族/stable duffusion.md",
-    "llm/LLM/5.model应用/AIGC（人工智能生成内容）/扩散家族/扩散模型DDPM（deosising diffusion probabilistic models）.md",
     "llm/LLM/5.model应用/回归模型/Logistic回归.md",
     "llm/LLM/5.model应用/回归模型/二类问题评判指标：混淆矩阵.md",
     "llm/LLM/5.model应用/回归模型/逻辑回归.md",
@@ -197,7 +218,6 @@
     "agent/Claude/Claude code MCP.md",
     "agent/AgentMenroy.md",
     "agent/1.preface.md",
-    "agent/MCP.md",
     "logo.png",
     "paper",
     "agent/网关/adr",
@@ -205,7 +225,6 @@
     "tool/Node.js",
     "linux/第一个服务器",
     "tool/包管理器",
-    "frontend/vue/vue进阶/pinia",
     "loge.png",
     "loge.jpg",
     "4749bb847d50d0f0204e4c72ec09bdb7.png",
